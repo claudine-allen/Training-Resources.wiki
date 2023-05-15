@@ -1,5 +1,6 @@
 # Introduction
 # Case Study 1 - MDC Online Account Application
+## Background
 MDC bank is doing everything possible to reduce the client wait time within their branches. Their strategy includes among other things, increasing the number of services which can be accessed on-line or at automatic teller machines. They have therefore been investing heavily in online banking strategies. Recently they have decided that they want to develop a web application for opening new accounts. 
 ##Background
 
