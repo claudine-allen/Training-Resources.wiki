@@ -1,4 +1,6 @@
 # Introduction
+This page contains a collection of simple yet interesting case studies which I use within training courses especially when teaching modelling using UML. Have fun trying some of them out for creating programming or modelling projects for yourself.
+
 # Case Study 1 - MDC Online Account Application
 ## Background
 MDC bank is doing everything possible to reduce the client wait time within their branches. Their strategy includes among other things, increasing the number of services which can be accessed on-line or at automatic teller machines. They have therefore been investing heavily in online banking strategies. Recently they have decided that they want to develop a web application for opening new accounts. 
